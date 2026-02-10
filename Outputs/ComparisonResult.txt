@@ -1,0 +1,12 @@
+Extra Records Count: 4
+Extra Record Key: 0010221
+Extra Record Key: 0010233
+Extra Record Key: 0010244
+Extra Record Key: 0010254
+Field Mismatch Count: 3
+Failed Fieldname: AMOUNT | Expected Input Value: "111.10" | Actual Value: "1113.10" | for record having key: 001012
+Failed Fieldname: AMOUNT | Expected Input Value: "112.10" | Actual Value: "1122.10" | for record having key: 001013
+Failed Fieldname: AMOUNT | Expected Input Value: "113.10" | Actual Value: "1133.10" | for record having key: 001014
+Duplicate Key Count: 2
+Duplicate primary key detected: 001004
+Duplicate primary key detected: 001005
